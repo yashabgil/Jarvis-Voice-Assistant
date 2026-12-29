@@ -1,3 +1,4 @@
+# Before running the file run the command in your terminal pip install -r requirements.txt
 import sqlite3
 import json
 import tkinter as tk
