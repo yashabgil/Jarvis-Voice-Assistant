@@ -14,6 +14,8 @@ import queue
 import pythoncom
 import re
 
+# You need to create your API KEY in open ai and then integrate it in the program as enviroment vaiable by command setx OPENAI_API_KEY "your_actual_api_key" and then
+# check it using command echo %OPENAI_API_KEY%
 from openai import OpenAI
 
 # ==========================================
