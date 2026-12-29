@@ -1,0 +1,277 @@
+[
+    {
+        "role": "user",
+        "content": "I am learning C++ programming.",
+        "timestamp": "2026-12-20 16:45:12"
+    },
+    {
+        "role": "user",
+        "content": "gpt I am learning C++ programming.",
+        "timestamp": "2026-12-20 16:45:19"
+    },
+    {
+        "role": "assistant",
+        "content": "Great! I can help you learn C++—whether you’re working on the basics, solving exercises, or debugging code. What would you like to start with?",
+        "timestamp": "2026-12-20 16:45:22"
+    },
+    {
+        "role": "user",
+        "content": "hello jarvis",
+        "timestamp": "2026-12-20 17:02:49"
+    },
+    {
+        "role": "assistant",
+        "content": "I encountered an AI error: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "timestamp": "2026-12-20 17:02:54"
+    },
+    {
+        "role": "user",
+        "content": "hello jarvis",
+        "timestamp": "2026-12-20 17:05:21"
+    },
+    {
+        "role": "user",
+        "content": "aapki Chori Pakdi gai",
+        "timestamp": "2026-12-20 17:05:23"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! I’m here to help. What would you like to work on in C++ today?",
+        "timestamp": "2026-12-20 17:05:24"
+    },
+    {
+        "role": "assistant",
+        "content": "अरे! कौन-सी चोरी? 😄 पिछली बार जो एरर आया था, वो API क्रेडिट्स खत्म होने का संदेश था—चोरी नहीं!",
+        "timestamp": "2026-12-20 17:05:26"
+    },
+    {
+        "role": "user",
+        "content": "what did i said before",
+        "timestamp": "2026-12-20 17:05:47"
+    },
+    {
+        "role": "assistant",
+        "content": "Just before this, you said: “aapki Chori Pakdi gai” (“Your theft was caught”).",
+        "timestamp": "2026-12-20 17:05:49"
+    },
+    {
+        "role": "user",
+        "content": "search on google about wikipedia",
+        "timestamp": "2026-12-20 17:35:35"
+    },
+    {
+        "role": "assistant",
+        "content": "I can’t perform a live Google search here. You can search for Wikipedia on Google: https://www.google.com/search?q=Wikipedia",
+        "timestamp": "2026-12-20 17:35:39"
+    },
+    {
+        "role": "user",
+        "content": "hey jarvis search on google about wikipedia",
+        "timestamp": "2026-12-20 17:39:09"
+    },
+    {
+        "role": "user",
+        "content": "hey jarvis search on google about wikipedia",
+        "timestamp": "2026-12-20 17:39:34"
+    },
+    {
+        "role": "user",
+        "content": "search google",
+        "timestamp": "2026-12-20 17:43:36"
+    },
+    {
+        "role": "assistant",
+        "content": "What would you like me to search for? If you mean Wikipedia, here’s a Google search: https://www.google.com/search?q=Wikipedia",
+        "timestamp": "2026-12-20 17:43:40"
+    },
+    {
+        "role": "user",
+        "content": "about wikipedia",
+        "timestamp": "2026-12-20 17:44:10"
+    },
+    {
+        "role": "assistant",
+        "content": "Wikipedia is a free online encyclopedia. Here’s a Google search about it: https://www.google.com/search?q=Wikipedia",
+        "timestamp": "2026-12-20 17:44:12"
+    },
+    {
+        "role": "user",
+        "content": "google search",
+        "timestamp": "2026-12-20 17:48:17"
+    },
+    {
+        "role": "assistant",
+        "content": "What would you like to search for? If you mean Wikipedia, [search Google for Wikipedia](https://www.google.com/search?q=Wikipedia).",
+        "timestamp": "2026-12-20 17:48:19"
+    },
+    {
+        "role": "user",
+        "content": "about w3school",
+        "timestamp": "2026-12-20 17:48:40"
+    },
+    {
+        "role": "assistant",
+        "content": "W3Schools is an online learning site with tutorials and examples for web technologies like HTML, CSS, JavaScript, and Python. [Search Google for W3Schools](https://www.google.com/search?q=W3Schools).",
+        "timestamp": "2026-12-20 17:48:42"
+    },
+    {
+        "role": "user",
+        "content": "jarvis search",
+        "timestamp": "2026-12-20 17:51:35"
+    },
+    {
+        "role": "assistant",
+        "content": "Sure—what would you like me to search for?",
+        "timestamp": "2026-12-20 17:51:38"
+    },
+    {
+        "role": "user",
+        "content": "about wikipedia",
+        "timestamp": "2026-12-20 17:51:46"
+    },
+    {
+        "role": "assistant",
+        "content": "Wikipedia is a free online encyclopedia that anyone can edit. [Search Google for Wikipedia](https://www.google.com/search?q=Wikipedia).",
+        "timestamp": "2026-12-20 17:51:50"
+    },
+    {
+        "role": "user",
+        "content": "search google",
+        "timestamp": "2026-12-20 17:52:05"
+    },
+    {
+        "role": "assistant",
+        "content": "What would you like me to search for on Google? You can also open [Google Search](https://www.google.com).",
+        "timestamp": "2026-12-20 17:52:07"
+    },
+    {
+        "role": "user",
+        "content": "python",
+        "timestamp": "2026-12-20 17:52:22"
+    },
+    {
+        "role": "assistant",
+        "content": "[Search Google for Python](https://www.google.com/search?q=Python)",
+        "timestamp": "2026-12-20 17:52:24"
+    },
+    {
+        "role": "user",
+        "content": "google search",
+        "timestamp": "2026-12-20 17:54:08"
+    },
+    {
+        "role": "assistant",
+        "content": "What would you like me to search for? [Open Google](https://www.google.com).",
+        "timestamp": "2026-12-20 17:54:11"
+    },
+    {
+        "role": "user",
+        "content": "about wikipedia",
+        "timestamp": "2026-12-20 17:54:26"
+    },
+    {
+        "role": "assistant",
+        "content": "Wikipedia is a free online encyclopedia that anyone can edit. [Search Google for Wikipedia](https://www.google.com/search?q=Wikipedia)",
+        "timestamp": "2026-12-20 17:54:28"
+    },
+    {
+        "role": "user",
+        "content": "Google search",
+        "timestamp": "2026-12-20 17:54:46"
+    },
+    {
+        "role": "assistant",
+        "content": "What would you like to search for? [Open Google](https://www.google.com).",
+        "timestamp": "2026-12-20 17:54:48"
+    },
+    {
+        "role": "user",
+        "content": "google search",
+        "timestamp": "2026-12-20 17:55:36"
+    },
+    {
+        "role": "user",
+        "content": "about wikipedia",
+        "timestamp": "2026-12-20 17:55:44"
+    },
+    {
+        "role": "user",
+        "content": "shutdown",
+        "timestamp": "2026-12-20 17:55:58"
+    },
+    {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-12-20 18:03:18"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! How can I help you today?",
+        "timestamp": "2026-12-20 18:03:21"
+    },
+    {
+        "role": "user",
+        "content": "gyaras first what time is today",
+        "timestamp": "2026-12-20 18:03:29"
+    },
+    {
+        "role": "assistant",
+        "content": "Do you mean the start time of Gyaras (Ekadashi) today? The timing depends on your location—what city are you in?",
+        "timestamp": "2026-12-20 18:03:32"
+    },
+    {
+        "role": "user",
+        "content": "time today",
+        "timestamp": "2026-12-20 18:03:46"
+    },
+    {
+        "role": "assistant",
+        "content": "Do you mean today’s Gyaras (Ekadashi) timing? Please tell me your city, since it varies by location.",
+        "timestamp": "2026-12-20 18:03:48"
+    },
+    {
+        "role": "user",
+        "content": "time",
+        "timestamp": "2026-12-20 18:04:00"
+    },
+    {
+        "role": "user",
+        "content": "what date",
+        "timestamp": "2026-12-20 18:04:26"
+    },
+    {
+        "role": "assistant",
+        "content": "Do you mean today’s date, or the date of Gyaras (Ekadashi)? For Gyaras, please tell me your city.",
+        "timestamp": "2026-12-20 18:04:29"
+    },
+    {
+        "role": "user",
+        "content": "today",
+        "timestamp": "2026-12-20 18:04:39"
+    },
+    {
+        "role": "assistant",
+        "content": "Do you mean today’s date? I don’t have the current date available in this chat.",
+        "timestamp": "2026-12-20 18:04:42"
+    },
+    {
+        "role": "user",
+        "content": "hello Jarvis",
+        "timestamp": "2026-12-20 18:06:24"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! I’m here. How can I help you today?",
+        "timestamp": "2026-12-20 18:06:27"
+    },
+    {
+        "role": "user",
+        "content": "Jarvis tell me about my Python program in the current files",
+        "timestamp": "2026-12-20 18:06:44"
+    },
+    {
+        "role": "assistant",
+        "content": "I can’t access files on your device from this chat. Upload your Python file or paste its code here, and I’ll explain what it does.",
+        "timestamp": "2026-12-20 18:06:46"
+    }
+]
